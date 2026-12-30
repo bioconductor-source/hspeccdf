@@ -1,0 +1,8 @@
+{
+  "filename": "hspeccdf_0.99.1.tar.gz",
+  "maintainer": "Bellomo S.E. <saraerika.bellomo@ircc.it>",
+  "package": "hspeccdf",
+  "source_ver": "src/contrib/hspeccdf_0.99.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/hspeccdf_0.99.1.tar.gz",
+  "version": "0.99.1"
+}
